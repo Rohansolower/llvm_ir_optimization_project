@@ -1,0 +1,4 @@
+implementation,mean_time,stddev,min_time,max_time,speedup,improvement_percent
+custom,[1;33m[WARNING][0m Executable not found: custom_opt_exec,,,,,
+optimized,[0;34m[INFO][0m Benchmarking optimized (optimized_exec)...,,,,,
+baseline,[0;34m[INFO][0m Benchmarking baseline (baseline_exec)...,,,,1.00,0.0

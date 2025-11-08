@@ -1,0 +1,14 @@
+# LLVM Optimization Project Environment Variables
+export LLVM_OPT_PROJECT_ROOT="/home/project-2025/7/llvm_ir_optimization_project"
+export PATH="$PATH:/home/project-2025/7/llvm_ir_optimization_project/scripts"
+export PYTHONPATH="/home/project-2025/7/llvm_ir_optimization_project/src/analysis_scripts:$PYTHONPATH"
+
+# LLVM configuration
+export LLVM_CONFIG=/usr/lib/llvm-18/bin/llvm-config
+
+# Add to PATH for easy access
+export PATH="$PATH:/home/project-2025/7/llvm_ir_optimization_project/build/executables"
+
+# Python virtual environment
+export VIRTUAL_ENV="/home/project-2025/7/llvm_ir_optimization_project/venv"
+export PATH="$VIRTUAL_ENV/bin:$PATH"

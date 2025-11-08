@@ -1,0 +1,67 @@
+{
+  "summary": {},
+  "comparisons": {
+    "baseline_vs_optimized": {
+      "total_lines": {
+        "before": 476,
+        "after": 421,
+        "improvement": 11.554621848739496
+      },
+      "functions": {
+        "before": 4,
+        "after": 5,
+        "improvement": -25.0
+      },
+      "loops": {
+        "before": 18,
+        "after": 27,
+        "improvement": -50.0
+      },
+      "metadata": {
+        "before": 17,
+        "after": 27,
+        "improvement": -58.82352941176471
+      },
+      "total_instructions": {
+        "before": 229,
+        "after": 144,
+        "improvement": 37.117903930131
+      }
+    },
+    "baseline_vs_custom": {
+      "total_lines": {
+        "before": 476,
+        "after": 308,
+        "improvement": 35.294117647058826
+      },
+      "functions": {
+        "before": 4,
+        "after": 4,
+        "improvement": 0.0
+      },
+      "loops": {
+        "before": 18,
+        "after": 8,
+        "improvement": 55.55555555555556
+      },
+      "metadata": {
+        "before": 17,
+        "after": 9,
+        "improvement": 47.05882352941176
+      },
+      "total_instructions": {
+        "before": 229,
+        "after": 139,
+        "improvement": 39.30131004366812
+      }
+    }
+  },
+  "recommendations": [
+    "Instruction count reduced by 37.1% - good optimization",
+    "Memory operations reduced by 70.7% - good cache optimization",
+    "Consider loop unrolling for small, tight loops",
+    "Apply vectorization for SIMD optimizations",
+    "Use profile-guided optimization for better performance",
+    "Experiment with different block sizes for cache optimization"
+  ]
+}

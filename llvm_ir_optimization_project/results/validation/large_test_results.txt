@@ -1,0 +1,43 @@
+=========================================
+Large Matrix Test Suite (1024x1024)
+=========================================
+
+=== Large Matrix Performance Test ===
+Matrix size: 1024x1024
+Block size: 32x32
+Estimated memory usage: 12.00 MB
+
+Initializing matrices...
+Performing warm-up run...
+Running performance measurements...
+Verifying results...
+
+=== Performance Results ===
+Implementation    | Time (s)  | Speedup | Correct
+-----------------|-----------|---------|---------
+Baseline         |    3.124  |   1.00x |     --
+Optimized (block)|    1.725  |   1.81x |    ✓
+Reordered (i-k-j)|    1.512  |   2.07x |    ✓
+
+=== Analysis ===
+✓ Blocking optimization effective: 1.81x speedup
+✓ Loop reordering effective: 2.07x speedup
+★ Best method: Loop reordering
+
+=== Memory Bandwidth Estimation ===
+Theoretical memory operations:
+  Baseline:  3221225472 operations
+  Optimized: 2147483648 operations
+  Reduction: 33.3%
+
+=== Cache Behavior Analysis ===
+Cache line size: 64 bytes
+Elements per cache line: 16 integers
+Expected cache behavior:
+  Baseline: Poor spatial locality, many cache misses
+  Blocked:  Better locality within 32x32 blocks
+  Reordered: Improved temporal locality
+
+=========================================
+Large matrix tests completed!
+=========================================

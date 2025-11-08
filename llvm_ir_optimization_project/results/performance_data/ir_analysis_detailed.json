@@ -1,0 +1,1110 @@
+{
+  "analysis_results": {
+    "baseline": {
+      "matrix_baseline_O2.ll": {
+        "instruction_counts": {
+          "load": 50,
+          "store": 8,
+          "add": 24,
+          "sub": 1,
+          "mul": 6,
+          "div": 0,
+          "rem": 0,
+          "and": 2,
+          "or": 16,
+          "xor": 0,
+          "shl": 1,
+          "lshr": 0,
+          "ashr": 0,
+          "icmp": 20,
+          "fcmp": 0,
+          "br": 30,
+          "switch": 0,
+          "call": 52,
+          "ret": 4,
+          "alloca": 3,
+          "getelementptr": 59,
+          "phi": 20,
+          "select": 0,
+          "trunc": 1,
+          "zext": 1,
+          "sext": 0,
+          "fptrunc": 0,
+          "fpext": 0,
+          "fptoui": 0,
+          "fptosi": 0,
+          "uitofp": 0,
+          "sitofp": 1,
+          "ptrtoint": 0,
+          "inttoptr": 0,
+          "bitcast": 0,
+          "basic_blocks": 0,
+          "functions": 4,
+          "total_instructions": 303
+        },
+        "loop_analysis": {
+          "loop_headers": 0,
+          "loop_metadata": 15,
+          "nested_loops": 0,
+          "vector_loops": 0
+        },
+        "memory_analysis": {
+          "array_accesses": 52,
+          "struct_accesses": 0,
+          "global_vars": 1,
+          "constant_loads": 0
+        },
+        "function_stats": {
+          "matrix_multiply_baseline": {
+            "instructions": 298,
+            "basic_blocks": 0,
+            "function_calls": 1
+          },
+          "initialize_matrix": {
+            "instructions": 39,
+            "basic_blocks": 0,
+            "function_calls": 1
+          },
+          "print_matrix_subset": {
+            "instructions": 49,
+            "basic_blocks": 0,
+            "function_calls": 2
+          },
+          "main": {
+            "instructions": 635,
+            "basic_blocks": 0,
+            "function_calls": 48
+          }
+        }
+      },
+      "matrix_baseline_O0.ll": {
+        "instruction_counts": {
+          "load": 41,
+          "store": 27,
+          "add": 8,
+          "sub": 1,
+          "mul": 1,
+          "div": 0,
+          "rem": 0,
+          "and": 0,
+          "or": 0,
+          "xor": 0,
+          "shl": 0,
+          "lshr": 0,
+          "ashr": 0,
+          "icmp": 7,
+          "fcmp": 0,
+          "br": 28,
+          "switch": 0,
+          "call": 16,
+          "ret": 4,
+          "alloca": 20,
+          "getelementptr": 18,
+          "phi": 0,
+          "select": 0,
+          "trunc": 1,
+          "zext": 0,
+          "sext": 12,
+          "fptrunc": 0,
+          "fpext": 0,
+          "fptoui": 0,
+          "fptosi": 0,
+          "uitofp": 0,
+          "sitofp": 1,
+          "ptrtoint": 0,
+          "inttoptr": 0,
+          "bitcast": 0,
+          "basic_blocks": 0,
+          "functions": 4,
+          "total_instructions": 189
+        },
+        "loop_analysis": {
+          "loop_headers": 0,
+          "loop_metadata": 7,
+          "nested_loops": 0,
+          "vector_loops": 0
+        },
+        "memory_analysis": {
+          "array_accesses": 18,
+          "struct_accesses": 0,
+          "global_vars": 0,
+          "constant_loads": 0
+        },
+        "function_stats": {
+          "matrix_multiply_baseline": {
+            "instructions": 213,
+            "basic_blocks": 0,
+            "function_calls": 0
+          },
+          "initialize_matrix": {
+            "instructions": 94,
+            "basic_blocks": 0,
+            "function_calls": 1
+          },
+          "print_matrix_subset": {
+            "instructions": 105,
+            "basic_blocks": 0,
+            "function_calls": 2
+          },
+          "main": {
+            "instructions": 114,
+            "basic_blocks": 0,
+            "function_calls": 13
+          }
+        }
+      },
+      "matrix_baseline.ll": {
+        "instruction_counts": {
+          "load": 6,
+          "store": 7,
+          "add": 18,
+          "sub": 1,
+          "mul": 2,
+          "div": 0,
+          "rem": 0,
+          "and": 0,
+          "or": 0,
+          "xor": 0,
+          "shl": 0,
+          "lshr": 0,
+          "ashr": 0,
+          "icmp": 17,
+          "fcmp": 0,
+          "br": 32,
+          "switch": 0,
+          "call": 22,
+          "ret": 4,
+          "alloca": 3,
+          "getelementptr": 11,
+          "phi": 18,
+          "select": 0,
+          "trunc": 1,
+          "zext": 2,
+          "sext": 0,
+          "fptrunc": 0,
+          "fpext": 0,
+          "fptoui": 0,
+          "fptosi": 0,
+          "uitofp": 0,
+          "sitofp": 1,
+          "ptrtoint": 0,
+          "inttoptr": 0,
+          "bitcast": 0,
+          "basic_blocks": 0,
+          "functions": 4,
+          "total_instructions": 149
+        },
+        "loop_analysis": {
+          "loop_headers": 0,
+          "loop_metadata": 16,
+          "nested_loops": 0,
+          "vector_loops": 0
+        },
+        "memory_analysis": {
+          "array_accesses": 11,
+          "struct_accesses": 0,
+          "global_vars": 1,
+          "constant_loads": 0
+        },
+        "function_stats": {
+          "matrix_multiply_baseline": {
+            "instructions": 72,
+            "basic_blocks": 0,
+            "function_calls": 0
+          },
+          "initialize_matrix": {
+            "instructions": 39,
+            "basic_blocks": 0,
+            "function_calls": 1
+          },
+          "print_matrix_subset": {
+            "instructions": 52,
+            "basic_blocks": 0,
+            "function_calls": 2
+          },
+          "main": {
+            "instructions": 244,
+            "basic_blocks": 0,
+            "function_calls": 19
+          }
+        }
+      },
+      "benchmark_matrix_O0.ll": {
+        "instruction_counts": {
+          "load": 86,
+          "store": 38,
+          "add": 8,
+          "sub": 2,
+          "mul": 2,
+          "div": 0,
+          "rem": 0,
+          "and": 0,
+          "or": 0,
+          "xor": 0,
+          "shl": 0,
+          "lshr": 0,
+          "ashr": 0,
+          "icmp": 8,
+          "fcmp": 0,
+          "br": 32,
+          "switch": 0,
+          "call": 18,
+          "ret": 5,
+          "alloca": 25,
+          "getelementptr": 16,
+          "phi": 0,
+          "select": 0,
+          "trunc": 0,
+          "zext": 0,
+          "sext": 16,
+          "fptrunc": 0,
+          "fpext": 0,
+          "fptoui": 0,
+          "fptosi": 0,
+          "uitofp": 0,
+          "sitofp": 1,
+          "ptrtoint": 0,
+          "inttoptr": 0,
+          "bitcast": 0,
+          "basic_blocks": 0,
+          "functions": 5,
+          "total_instructions": 262
+        },
+        "loop_analysis": {
+          "loop_headers": 0,
+          "loop_metadata": 8,
+          "nested_loops": 0,
+          "vector_loops": 0
+        },
+        "memory_analysis": {
+          "array_accesses": 0,
+          "struct_accesses": 0,
+          "global_vars": 0,
+          "constant_loads": 0
+        },
+        "function_stats": {
+          "matrix_multiply_large": {
+            "instructions": 223,
+            "basic_blocks": 0,
+            "function_calls": 1
+          },
+          "initialize_matrix": {
+            "instructions": 106,
+            "basic_blocks": 0,
+            "function_calls": 1
+          },
+          "allocate_matrix": {
+            "instructions": 80,
+            "basic_blocks": 0,
+            "function_calls": 2
+          },
+          "free_matrix": {
+            "instructions": 64,
+            "basic_blocks": 0,
+            "function_calls": 2
+          },
+          "main": {
+            "instructions": 222,
+            "basic_blocks": 0,
+            "function_calls": 12
+          }
+        }
+      }
+    },
+    "optimized": {
+      "matrix_optimized.ll": {
+        "instruction_counts": {
+          "load": 11,
+          "store": 6,
+          "add": 34,
+          "sub": 1,
+          "mul": 3,
+          "div": 0,
+          "rem": 0,
+          "and": 0,
+          "or": 0,
+          "xor": 0,
+          "shl": 0,
+          "lshr": 0,
+          "ashr": 0,
+          "icmp": 26,
+          "fcmp": 0,
+          "br": 50,
+          "switch": 0,
+          "call": 26,
+          "ret": 5,
+          "alloca": 3,
+          "getelementptr": 14,
+          "phi": 31,
+          "select": 0,
+          "trunc": 4,
+          "zext": 2,
+          "sext": 0,
+          "fptrunc": 0,
+          "fpext": 0,
+          "fptoui": 0,
+          "fptosi": 0,
+          "uitofp": 0,
+          "sitofp": 1,
+          "ptrtoint": 0,
+          "inttoptr": 0,
+          "bitcast": 0,
+          "basic_blocks": 0,
+          "functions": 5,
+          "total_instructions": 222
+        },
+        "loop_analysis": {
+          "loop_headers": 0,
+          "loop_metadata": 25,
+          "nested_loops": 0,
+          "vector_loops": 0
+        },
+        "memory_analysis": {
+          "array_accesses": 14,
+          "struct_accesses": 0,
+          "global_vars": 1,
+          "constant_loads": 0
+        },
+        "function_stats": {
+          "matrix_multiply_optimized": {
+            "instructions": 132,
+            "basic_blocks": 0,
+            "function_calls": 1
+          },
+          "matrix_multiply_reordered": {
+            "instructions": 78,
+            "basic_blocks": 0,
+            "function_calls": 1
+          },
+          "initialize_matrix": {
+            "instructions": 39,
+            "basic_blocks": 0,
+            "function_calls": 1
+          },
+          "print_matrix_subset": {
+            "instructions": 52,
+            "basic_blocks": 0,
+            "function_calls": 2
+          },
+          "main": {
+            "instructions": 302,
+            "basic_blocks": 0,
+            "function_calls": 21
+          }
+        }
+      },
+      "benchmark_matrix_O2.ll": {
+        "instruction_counts": {
+          "load": 85,
+          "store": 31,
+          "add": 43,
+          "sub": 0,
+          "mul": 0,
+          "div": 0,
+          "rem": 0,
+          "and": 2,
+          "or": 1,
+          "xor": 0,
+          "shl": 1,
+          "lshr": 0,
+          "ashr": 0,
+          "icmp": 38,
+          "fcmp": 0,
+          "br": 69,
+          "switch": 0,
+          "call": 40,
+          "ret": 5,
+          "alloca": 0,
+          "getelementptr": 88,
+          "phi": 41,
+          "select": 0,
+          "trunc": 0,
+          "zext": 4,
+          "sext": 1,
+          "fptrunc": 0,
+          "fpext": 0,
+          "fptoui": 0,
+          "fptosi": 0,
+          "uitofp": 0,
+          "sitofp": 3,
+          "ptrtoint": 0,
+          "inttoptr": 0,
+          "bitcast": 0,
+          "basic_blocks": 0,
+          "functions": 5,
+          "total_instructions": 457
+        },
+        "loop_analysis": {
+          "loop_headers": 0,
+          "loop_metadata": 32,
+          "nested_loops": 0,
+          "vector_loops": 0
+        },
+        "memory_analysis": {
+          "array_accesses": 0,
+          "struct_accesses": 0,
+          "global_vars": 0,
+          "constant_loads": 0
+        },
+        "function_stats": {
+          "matrix_multiply_large": {
+            "instructions": 167,
+            "basic_blocks": 0,
+            "function_calls": 3
+          },
+          "initialize_matrix": {
+            "instructions": 54,
+            "basic_blocks": 0,
+            "function_calls": 1
+          },
+          "allocate_matrix": {
+            "instructions": 40,
+            "basic_blocks": 0,
+            "function_calls": 2
+          },
+          "free_matrix": {
+            "instructions": 35,
+            "basic_blocks": 0,
+            "function_calls": 2
+          },
+          "main": {
+            "instructions": 1006,
+            "basic_blocks": 0,
+            "function_calls": 32
+          }
+        }
+      },
+      "matrix_optimized_O2.ll": {
+        "instruction_counts": {
+          "load": 73,
+          "store": 25,
+          "add": 54,
+          "sub": 1,
+          "mul": 22,
+          "div": 0,
+          "rem": 0,
+          "and": 2,
+          "or": 17,
+          "xor": 0,
+          "shl": 5,
+          "lshr": 0,
+          "ashr": 0,
+          "icmp": 28,
+          "fcmp": 0,
+          "br": 47,
+          "switch": 0,
+          "call": 54,
+          "ret": 5,
+          "alloca": 3,
+          "getelementptr": 90,
+          "phi": 40,
+          "select": 0,
+          "trunc": 4,
+          "zext": 1,
+          "sext": 0,
+          "fptrunc": 0,
+          "fpext": 0,
+          "fptoui": 0,
+          "fptosi": 0,
+          "uitofp": 0,
+          "sitofp": 1,
+          "ptrtoint": 0,
+          "inttoptr": 0,
+          "bitcast": 0,
+          "basic_blocks": 0,
+          "functions": 5,
+          "total_instructions": 477
+        },
+        "loop_analysis": {
+          "loop_headers": 0,
+          "loop_metadata": 23,
+          "nested_loops": 0,
+          "vector_loops": 0
+        },
+        "memory_analysis": {
+          "array_accesses": 73,
+          "struct_accesses": 0,
+          "global_vars": 1,
+          "constant_loads": 0
+        },
+        "function_stats": {
+          "matrix_multiply_optimized": {
+            "instructions": 465,
+            "basic_blocks": 0,
+            "function_calls": 1
+          },
+          "matrix_multiply_reordered": {
+            "instructions": 196,
+            "basic_blocks": 0,
+            "function_calls": 1
+          },
+          "initialize_matrix": {
+            "instructions": 39,
+            "basic_blocks": 0,
+            "function_calls": 1
+          },
+          "print_matrix_subset": {
+            "instructions": 49,
+            "basic_blocks": 0,
+            "function_calls": 2
+          },
+          "main": {
+            "instructions": 782,
+            "basic_blocks": 0,
+            "function_calls": 49
+          }
+        }
+      }
+    },
+    "custom": {
+      "matrix_with_loop_opt.ll": {
+        "instruction_counts": {
+          "load": 41,
+          "store": 27,
+          "add": 8,
+          "sub": 1,
+          "mul": 1,
+          "div": 0,
+          "rem": 0,
+          "and": 0,
+          "or": 0,
+          "xor": 0,
+          "shl": 0,
+          "lshr": 0,
+          "ashr": 0,
+          "icmp": 7,
+          "fcmp": 0,
+          "br": 28,
+          "switch": 0,
+          "call": 16,
+          "ret": 4,
+          "alloca": 20,
+          "getelementptr": 18,
+          "phi": 0,
+          "select": 0,
+          "trunc": 1,
+          "zext": 0,
+          "sext": 12,
+          "fptrunc": 0,
+          "fpext": 0,
+          "fptoui": 0,
+          "fptosi": 0,
+          "uitofp": 0,
+          "sitofp": 1,
+          "ptrtoint": 0,
+          "inttoptr": 0,
+          "bitcast": 0,
+          "basic_blocks": 0,
+          "functions": 4,
+          "total_instructions": 189
+        },
+        "loop_analysis": {
+          "loop_headers": 0,
+          "loop_metadata": 7,
+          "nested_loops": 0,
+          "vector_loops": 0
+        },
+        "memory_analysis": {
+          "array_accesses": 18,
+          "struct_accesses": 0,
+          "global_vars": 0,
+          "constant_loads": 0
+        },
+        "function_stats": {
+          "matrix_multiply_baseline": {
+            "instructions": 213,
+            "basic_blocks": 0,
+            "function_calls": 0
+          },
+          "initialize_matrix": {
+            "instructions": 94,
+            "basic_blocks": 0,
+            "function_calls": 1
+          },
+          "print_matrix_subset": {
+            "instructions": 105,
+            "basic_blocks": 0,
+            "function_calls": 2
+          },
+          "main": {
+            "instructions": 114,
+            "basic_blocks": 0,
+            "function_calls": 13
+          }
+        }
+      },
+      "matrix_optimized_custom.ll": {
+        "instruction_counts": {
+          "load": 41,
+          "store": 27,
+          "add": 8,
+          "sub": 1,
+          "mul": 1,
+          "div": 0,
+          "rem": 0,
+          "and": 0,
+          "or": 0,
+          "xor": 0,
+          "shl": 0,
+          "lshr": 0,
+          "ashr": 0,
+          "icmp": 7,
+          "fcmp": 0,
+          "br": 28,
+          "switch": 0,
+          "call": 16,
+          "ret": 4,
+          "alloca": 20,
+          "getelementptr": 18,
+          "phi": 0,
+          "select": 0,
+          "trunc": 1,
+          "zext": 0,
+          "sext": 12,
+          "fptrunc": 0,
+          "fpext": 0,
+          "fptoui": 0,
+          "fptosi": 0,
+          "uitofp": 0,
+          "sitofp": 1,
+          "ptrtoint": 0,
+          "inttoptr": 0,
+          "bitcast": 0,
+          "basic_blocks": 0,
+          "functions": 4,
+          "total_instructions": 189
+        },
+        "loop_analysis": {
+          "loop_headers": 0,
+          "loop_metadata": 7,
+          "nested_loops": 0,
+          "vector_loops": 0
+        },
+        "memory_analysis": {
+          "array_accesses": 18,
+          "struct_accesses": 0,
+          "global_vars": 0,
+          "constant_loads": 0
+        },
+        "function_stats": {
+          "matrix_multiply_baseline": {
+            "instructions": 213,
+            "basic_blocks": 0,
+            "function_calls": 0
+          },
+          "initialize_matrix": {
+            "instructions": 94,
+            "basic_blocks": 0,
+            "function_calls": 1
+          },
+          "print_matrix_subset": {
+            "instructions": 105,
+            "basic_blocks": 0,
+            "function_calls": 2
+          },
+          "main": {
+            "instructions": 114,
+            "basic_blocks": 0,
+            "function_calls": 13
+          }
+        }
+      },
+      "matrix_with_pass.ll": {
+        "instruction_counts": {
+          "load": 41,
+          "store": 27,
+          "add": 8,
+          "sub": 1,
+          "mul": 1,
+          "div": 0,
+          "rem": 0,
+          "and": 0,
+          "or": 0,
+          "xor": 0,
+          "shl": 0,
+          "lshr": 0,
+          "ashr": 0,
+          "icmp": 7,
+          "fcmp": 0,
+          "br": 28,
+          "switch": 0,
+          "call": 16,
+          "ret": 4,
+          "alloca": 20,
+          "getelementptr": 18,
+          "phi": 0,
+          "select": 0,
+          "trunc": 1,
+          "zext": 0,
+          "sext": 12,
+          "fptrunc": 0,
+          "fpext": 0,
+          "fptoui": 0,
+          "fptosi": 0,
+          "uitofp": 0,
+          "sitofp": 1,
+          "ptrtoint": 0,
+          "inttoptr": 0,
+          "bitcast": 0,
+          "basic_blocks": 0,
+          "functions": 4,
+          "total_instructions": 189
+        },
+        "loop_analysis": {
+          "loop_headers": 0,
+          "loop_metadata": 7,
+          "nested_loops": 0,
+          "vector_loops": 0
+        },
+        "memory_analysis": {
+          "array_accesses": 18,
+          "struct_accesses": 0,
+          "global_vars": 0,
+          "constant_loads": 0
+        },
+        "function_stats": {
+          "matrix_multiply_baseline": {
+            "instructions": 213,
+            "basic_blocks": 0,
+            "function_calls": 0
+          },
+          "initialize_matrix": {
+            "instructions": 94,
+            "basic_blocks": 0,
+            "function_calls": 1
+          },
+          "print_matrix_subset": {
+            "instructions": 105,
+            "basic_blocks": 0,
+            "function_calls": 2
+          },
+          "main": {
+            "instructions": 114,
+            "basic_blocks": 0,
+            "function_calls": 13
+          }
+        }
+      }
+    }
+  },
+  "comparisons": {
+    "baseline_vs_optimized": {
+      "br": {
+        "file1": 30,
+        "file2": 50,
+        "difference": 20,
+        "percent_change": 66.66666666666666
+      },
+      "ashr": {
+        "file1": 0,
+        "file2": 0,
+        "difference": 0,
+        "percent_change": Infinity
+      },
+      "fptoui": {
+        "file1": 0,
+        "file2": 0,
+        "difference": 0,
+        "percent_change": Infinity
+      },
+      "alloca": {
+        "file1": 3,
+        "file2": 3,
+        "difference": 0,
+        "percent_change": 0.0
+      },
+      "call": {
+        "file1": 52,
+        "file2": 26,
+        "difference": -26,
+        "percent_change": -50.0
+      },
+      "lshr": {
+        "file1": 0,
+        "file2": 0,
+        "difference": 0,
+        "percent_change": Infinity
+      },
+      "and": {
+        "file1": 2,
+        "file2": 0,
+        "difference": -2,
+        "percent_change": -100.0
+      },
+      "zext": {
+        "file1": 1,
+        "file2": 2,
+        "difference": 1,
+        "percent_change": 100.0
+      },
+      "sitofp": {
+        "file1": 1,
+        "file2": 1,
+        "difference": 0,
+        "percent_change": 0.0
+      },
+      "sub": {
+        "file1": 1,
+        "file2": 1,
+        "difference": 0,
+        "percent_change": 0.0
+      },
+      "switch": {
+        "file1": 0,
+        "file2": 0,
+        "difference": 0,
+        "percent_change": Infinity
+      },
+      "getelementptr": {
+        "file1": 59,
+        "file2": 14,
+        "difference": -45,
+        "percent_change": -76.27118644067797
+      },
+      "ptrtoint": {
+        "file1": 0,
+        "file2": 0,
+        "difference": 0,
+        "percent_change": Infinity
+      },
+      "add": {
+        "file1": 24,
+        "file2": 34,
+        "difference": 10,
+        "percent_change": 41.66666666666667
+      },
+      "bitcast": {
+        "file1": 0,
+        "file2": 0,
+        "difference": 0,
+        "percent_change": Infinity
+      },
+      "ret": {
+        "file1": 4,
+        "file2": 5,
+        "difference": 1,
+        "percent_change": 25.0
+      },
+      "load": {
+        "file1": 50,
+        "file2": 11,
+        "difference": -39,
+        "percent_change": -78.0
+      },
+      "fptrunc": {
+        "file1": 0,
+        "file2": 0,
+        "difference": 0,
+        "percent_change": Infinity
+      },
+      "phi": {
+        "file1": 20,
+        "file2": 31,
+        "difference": 11,
+        "percent_change": 55.00000000000001
+      },
+      "div": {
+        "file1": 0,
+        "file2": 0,
+        "difference": 0,
+        "percent_change": Infinity
+      },
+      "basic_blocks": {
+        "file1": 0,
+        "file2": 0,
+        "difference": 0,
+        "percent_change": Infinity
+      },
+      "rem": {
+        "file1": 0,
+        "file2": 0,
+        "difference": 0,
+        "percent_change": Infinity
+      },
+      "inttoptr": {
+        "file1": 0,
+        "file2": 0,
+        "difference": 0,
+        "percent_change": Infinity
+      },
+      "mul": {
+        "file1": 6,
+        "file2": 3,
+        "difference": -3,
+        "percent_change": -50.0
+      },
+      "sext": {
+        "file1": 0,
+        "file2": 0,
+        "difference": 0,
+        "percent_change": Infinity
+      },
+      "icmp": {
+        "file1": 20,
+        "file2": 26,
+        "difference": 6,
+        "percent_change": 30.0
+      },
+      "trunc": {
+        "file1": 1,
+        "file2": 4,
+        "difference": 3,
+        "percent_change": 300.0
+      },
+      "fpext": {
+        "file1": 0,
+        "file2": 0,
+        "difference": 0,
+        "percent_change": Infinity
+      },
+      "fptosi": {
+        "file1": 0,
+        "file2": 0,
+        "difference": 0,
+        "percent_change": Infinity
+      },
+      "store": {
+        "file1": 8,
+        "file2": 6,
+        "difference": -2,
+        "percent_change": -25.0
+      },
+      "xor": {
+        "file1": 0,
+        "file2": 0,
+        "difference": 0,
+        "percent_change": Infinity
+      },
+      "shl": {
+        "file1": 1,
+        "file2": 0,
+        "difference": -1,
+        "percent_change": -100.0
+      },
+      "uitofp": {
+        "file1": 0,
+        "file2": 0,
+        "difference": 0,
+        "percent_change": Infinity
+      },
+      "fcmp": {
+        "file1": 0,
+        "file2": 0,
+        "difference": 0,
+        "percent_change": Infinity
+      },
+      "or": {
+        "file1": 16,
+        "file2": 0,
+        "difference": -16,
+        "percent_change": -100.0
+      },
+      "functions": {
+        "file1": 4,
+        "file2": 5,
+        "difference": 1,
+        "percent_change": 25.0
+      },
+      "select": {
+        "file1": 0,
+        "file2": 0,
+        "difference": 0,
+        "percent_change": Infinity
+      },
+      "total_instructions": {
+        "file1": 303,
+        "file2": 222,
+        "difference": -81,
+        "percent_change": -26.732673267326735
+      }
+    }
+  },
+  "summary": {
+    "baseline": {
+      "matrix_baseline_O2.ll": {
+        "total_instructions": 303,
+        "memory_operations": 58,
+        "arithmetic_operations": 31,
+        "control_flow": 82,
+        "basic_blocks": 0,
+        "functions": 4
+      },
+      "matrix_baseline_O0.ll": {
+        "total_instructions": 189,
+        "memory_operations": 68,
+        "arithmetic_operations": 10,
+        "control_flow": 44,
+        "basic_blocks": 0,
+        "functions": 4
+      },
+      "matrix_baseline.ll": {
+        "total_instructions": 149,
+        "memory_operations": 13,
+        "arithmetic_operations": 21,
+        "control_flow": 54,
+        "basic_blocks": 0,
+        "functions": 4
+      },
+      "benchmark_matrix_O0.ll": {
+        "total_instructions": 262,
+        "memory_operations": 124,
+        "arithmetic_operations": 12,
+        "control_flow": 50,
+        "basic_blocks": 0,
+        "functions": 5
+      }
+    },
+    "optimized": {
+      "matrix_optimized.ll": {
+        "total_instructions": 222,
+        "memory_operations": 17,
+        "arithmetic_operations": 38,
+        "control_flow": 76,
+        "basic_blocks": 0,
+        "functions": 5
+      },
+      "benchmark_matrix_O2.ll": {
+        "total_instructions": 457,
+        "memory_operations": 116,
+        "arithmetic_operations": 43,
+        "control_flow": 109,
+        "basic_blocks": 0,
+        "functions": 5
+      },
+      "matrix_optimized_O2.ll": {
+        "total_instructions": 477,
+        "memory_operations": 98,
+        "arithmetic_operations": 77,
+        "control_flow": 101,
+        "basic_blocks": 0,
+        "functions": 5
+      }
+    },
+    "custom": {
+      "matrix_with_loop_opt.ll": {
+        "total_instructions": 189,
+        "memory_operations": 68,
+        "arithmetic_operations": 10,
+        "control_flow": 44,
+        "basic_blocks": 0,
+        "functions": 4
+      },
+      "matrix_optimized_custom.ll": {
+        "total_instructions": 189,
+        "memory_operations": 68,
+        "arithmetic_operations": 10,
+        "control_flow": 44,
+        "basic_blocks": 0,
+        "functions": 4
+      },
+      "matrix_with_pass.ll": {
+        "total_instructions": 189,
+        "memory_operations": 68,
+        "arithmetic_operations": 10,
+        "control_flow": 44,
+        "basic_blocks": 0,
+        "functions": 4
+      }
+    }
+  }
+}

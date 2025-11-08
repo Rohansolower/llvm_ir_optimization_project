@@ -1,0 +1,195 @@
+#include "llvm/Pass.h"
+#include "llvm/IR/Function.h"
+#include "llvm/IR/Instructions.h"
+#include "llvm/IR/InstrTypes.h"
+#include "llvm/IR/IRBuilder.h"
+#include "llvm/Support/raw_ostream.h"
+#include "llvm/IR/LegacyPassManager.h"
+#include "llvm/Transforms/IPO/PassManagerBuilder.h"
+#include "llvm/Analysis/LoopInfo.h"
+#include "llvm/Analysis/ScalarEvolution.h"
+#include "llvm/Analysis/ScalarEvolutionExpressions.h"
+
+using namespace llvm;
+
+namespace {
+    class MatrixOptPass : public FunctionPass {
+    public:
+        static char ID;
+        MatrixOptPass() : FunctionPass(ID) {}
+        
+        bool runOnFunction(Function &F) override {
+            bool changed = false;
+            
+            errs() << "\n=== MatrixOptPass: Analyzing function '" << F.getName() << "' ===\n";
+            
+            // Get analysis results
+            auto &LI = getAnalysis<LoopInfoWrapperPass>().getLoopInfo();
+            auto &SE = getAnalysis<ScalarEvolutionWrapperPass>().getSE();
+            
+            // Count instructions before optimization
+            int initial_instructions = countInstructions(F);
+            errs() << "Initial instruction count: " << initial_instructions << "\n";
+            
+            // Apply various optimizations
+            changed |= optimizeMatrixMultiplications(F, LI, SE);
+            changed |= strengthReduction(F);
+            changed |= eliminateRedundantStores(F);
+            
+            // Count instructions after optimization
+            int final_instructions = countInstructions(F);
+            errs() << "Final instruction count: " << final_instructions << "\n";
+            errs() << "Reduction: " << (initial_instructions - final_instructions) 
+                   << " instructions (" << (100.0 * (initial_instructions - final_instructions) / initial_instructions) 
+                   << "% reduction)\n";
+            
+            return changed;
+        }
+        
+        void getAnalysisUsage(AnalysisUsage &AU) const override {
+            AU.addRequired<LoopInfoWrapperPass>();
+            AU.addRequired<ScalarEvolutionWrapperPass>();
+            AU.setPreservesCFG();
+        }
+        
+    private:
+        int countInstructions(Function &F) {
+            int count = 0;
+            for (auto &BB : F) {
+                count += BB.size();
+            }
+            return count;
+        }
+        
+        bool optimizeMatrixMultiplications(Function &F, LoopInfo &LI, ScalarEvolution &SE) {
+            bool changed = false;
+            
+            for (auto &BB : F) {
+                for (auto &I : BB) {
+                    // Look for multiplication patterns in nested loops
+                    if (auto *binOp = dyn_cast<BinaryOperator>(&I)) {
+                        if (binOp->getOpcode() == Instruction::Mul) {
+                            if (isInNestedLoop(&I, LI)) {
+                                errs() << "Found multiplication in nested loop: " << I << "\n";
+                                
+                                // Check if this is part of matrix multiplication pattern
+                                if (isMatrixMultiplicationPattern(binOp)) {
+                                    errs() << "  -> Matrix multiplication pattern detected!\n";
+                                    // Could apply specialized optimizations here
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+            
+            return changed;
+        }
+        
+        bool strengthReduction(Function &F) {
+            bool changed = false;
+            
+            for (auto &BB : F) {
+                for (auto &I : BB) {
+                    // Strength reduction: convert multiplication to shifts where possible
+                    if (auto *binOp = dyn_cast<BinaryOperator>(&I)) {
+                        if (binOp->getOpcode() == Instruction::Mul) {
+                            if (auto *constant = dyn_cast<ConstantInt>(binOp->getOperand(1))) {
+                                int64_t val = constant->getSExtValue();
+                                
+                                // Check if it's a power of 2
+                                if (val > 0 && (val & (val - 1)) == 0) {
+                                    errs() << "Strength reduction: mul by " << val 
+                                           << " -> shl by " << Log2_64(val) << "\n";
+                                    
+                                    IRBuilder<> builder(binOp);
+                                    Value *shiftAmount = builder.getInt64(Log2_64(val));
+                                    Value *shiftInst = builder.CreateShl(binOp->getOperand(0), shiftAmount);
+                                    
+                                    binOp->replaceAllUsesWith(shiftInst);
+                                    binOp->eraseFromParent();
+                                    changed = true;
+                                }
+                            }
+                        }
+                    }
+                }
+            }
+            
+            return changed;
+        }
+        
+        bool eliminateRedundantStores(Function &F) {
+            bool changed = false;
+            
+            for (auto &BB : F) {
+                std::vector<StoreInst*> storesToRemove;
+                
+                for (auto &I : BB) {
+                    if (auto *store = dyn_cast<StoreInst>(&I)) {
+                        // Check if this store is immediately overwritten
+                        if (isRedundantStore(store)) {
+                            errs() << "Eliminating redundant store: " << *store << "\n";
+                            storesToRemove.push_back(store);
+                        }
+                    }
+                }
+                
+                // Remove redundant stores
+                for (auto *store : storesToRemove) {
+                    store->eraseFromParent();
+                    changed = true;
+                }
+            }
+            
+            return changed;
+        }
+        
+        bool isInNestedLoop(Instruction *I, LoopInfo &LI) {
+            auto *loop = LI.getLoopFor(I->getParent());
+            int depth = 0;
+            while (loop) {
+                depth++;
+                loop = loop->getParentLoop();
+            }
+            return depth >= 2; // At least 2 levels of nesting
+        }
+        
+        bool isMatrixMultiplicationPattern(BinaryOperator *mul) {
+            // Check if this multiplication is part of accumulation pattern
+            for (auto *user : mul->users()) {
+                if (isa<BinaryOperator>(user)) {
+                    return true;
+                }
+            }
+            return false;
+        }
+        
+        bool isRedundantStore(StoreInst *store) {
+            // Simple heuristic: if next instruction is store to same location
+            auto *nextInst = store->getNextNode();
+            if (auto *nextStore = dyn_cast<StoreInst>(nextInst)) {
+                if (store->getPointerOperand() == nextStore->getPointerOperand()) {
+                    return true;
+                }
+            }
+            return false;
+        }
+    };
+}
+
+char MatrixOptPass::ID = 0;
+
+// Register the pass
+static RegisterPass<MatrixOptPass> X("matrix-opt", 
+    "Matrix Multiplication Optimization Pass", false, false);
+
+// Automatically enable the pass
+static void registerMatrixOptPass(const PassManagerBuilder &,
+                                 legacy::PassManagerBase &PM) {
+    PM.add(new MatrixOptPass());
+}
+
+static RegisterStandardPasses
+RegisterMyPass(PassManagerBuilder::EP_EarlyAsPossible,
+               registerMatrixOptPass);

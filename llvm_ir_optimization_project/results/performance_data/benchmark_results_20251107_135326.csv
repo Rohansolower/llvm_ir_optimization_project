@@ -1,0 +1,3 @@
+implementation,mean_time,stddev,min_time,max_time
+optimized,[0;34m[INFO][0m Benchmarking optimized (optimized_exec)...,,,
+baseline,[0;34m[INFO][0m Benchmarking baseline (baseline_exec)...,,,

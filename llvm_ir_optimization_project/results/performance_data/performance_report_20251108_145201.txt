@@ -1,0 +1,25 @@
+========================================
+LLVM Optimization Project - Benchmark Results
+========================================
+Generated: Sat Nov  8 02:52:01 PM IST 2025
+
+PERFORMANCE RESULTS:
+====================
+[0;34m[INFO][0m Running O0_baseline benchmark (3 iterations)...: 0.000000 seconds (± 0.000000)
+[0;34m[INFO][0m Running O2_optimized benchmark (3 iterations)...: 0.000000 seconds (± 0.000000)
+[0;34m[INFO][0m Running O3_optimized benchmark (3 iterations)...: 0.000000 seconds (± 0.000000)
+[0;34m[INFO][0m Running custom_pass benchmark (3 iterations)...: 0.000000 seconds (± 0.000000)
+[0;34m[INFO][0m Running hand_optimized benchmark (3 iterations)...: 0.000000 seconds (± 0.000000)
+[0;34m[INFO][0m Running original_baseline benchmark (3 iterations)...: 0.000000 seconds (± 0.000000)
+
+PERFORMANCE COMPARISON:
+=======================
+
+DETAILED TIMINGS:
+=================
+[0;34m[INFO][0m Running O0_baseline benchmark (3 iterations)...: 
+[0;34m[INFO][0m Running O2_optimized benchmark (3 iterations)...: 
+[0;34m[INFO][0m Running O3_optimized benchmark (3 iterations)...: 
+[0;34m[INFO][0m Running custom_pass benchmark (3 iterations)...: 
+[0;34m[INFO][0m Running hand_optimized benchmark (3 iterations)...: 
+[0;34m[INFO][0m Running original_baseline benchmark (3 iterations)...: 

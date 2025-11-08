@@ -1,0 +1,60 @@
+LLVM IR ANALYSIS REPORT
+=======================
+Generated: Sat Nov  8 02:47:08 PM IST 2025
+
+BASELINE FILES:
+-------------------
+File: benchmark_matrix_O0.ll
+  Size: 396 lines
+  Functions: 5
+  Instructions: 105
+
+File: matrix_baseline.ll
+  Size: 298 lines
+  Functions: 4
+  Instructions: 74
+
+File: matrix_baseline_O0.ll
+  Size: 308 lines
+  Functions: 4
+  Instructions: 80
+
+File: matrix_baseline_O2.ll
+  Size: 476 lines
+  Functions: 4
+  Instructions: 75
+
+OPTIMIZED FILES:
+-------------------
+File: benchmark_matrix_O2.ll
+  Size: 685 lines
+  Functions: 5
+  Instructions: 138
+
+File: matrix_optimized.ll
+  Size: 421 lines
+  Functions: 5
+  Instructions: 98
+
+File: matrix_optimized_O2.ll
+  Size: 688 lines
+  Functions: 5
+  Instructions: 114
+
+CUSTOM FILES:
+-------------------
+File: matrix_optimized_custom.ll
+  Size: 308 lines
+  Functions: 4
+  Instructions: 80
+
+File: matrix_with_loop_opt.ll
+  Size: 308 lines
+  Functions: 4
+  Instructions: 80
+
+File: matrix_with_pass.ll
+  Size: 308 lines
+  Functions: 4
+  Instructions: 80
+

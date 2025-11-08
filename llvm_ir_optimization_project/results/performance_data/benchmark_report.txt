@@ -1,0 +1,14 @@
+Matrix Multiplication Benchmark Results
+==================================================
+
+EXECUTION TIMES:
+------------------------------
+    baseline: 0.248s ± 0.006s (min: 0.241s, max: 0.255s)
+   optimized: 0.027s ± 0.001s (min: 0.027s, max: 0.028s)
+      custom: 0.248s ± 0.009s (min: 0.242s, max: 0.264s)
+
+PERFORMANCE COMPARISON:
+------------------------------
+Baseline: 0.248s
+   optimized: 9.09x speedup (89.0% reduction)
+      custom: 1.00x speedup (-0.1% reduction)

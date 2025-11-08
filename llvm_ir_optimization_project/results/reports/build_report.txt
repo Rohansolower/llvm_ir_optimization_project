@@ -1,0 +1,54 @@
+LLVM Optimization Project - Build Report
+Generated: Sat Nov  8 02:55:43 PM IST 2025
+Project Root: /home/project-2025/7/llvm_ir_optimization_project
+
+BUILD SUMMARY:
+==============
+
+Generated IR Files:
+-------------------
+  baseline/benchmark_matrix_O0.ll
+  baseline/matrix_baseline.ll
+  baseline/matrix_baseline_O0.ll
+  baseline/matrix_baseline_O2.ll
+  custom/matrix_optimized_custom.ll
+  custom/matrix_with_loop_opt.ll
+  custom/matrix_with_pass.ll
+  optimized/benchmark_matrix_O2.ll
+  optimized/matrix_optimized.ll
+  optimized/matrix_optimized_O2.ll
+
+Built Executables:
+------------------
+  baseline_exec
+  baseline_exec_O2
+  benchmark_large
+  benchmark_large_O0
+  benchmark_matrix
+  benchmark_matrix_O2
+  benchmark_matrix_O3
+  custom_opt_exec
+  large_benchmark_O0
+  large_benchmark_O2
+  large_benchmark_O3
+  large_test_test
+  large_test_test_O0
+  measure_performance
+  optimized_exec
+  small_test_test
+  small_test_test_O0
+  test_correctness_test
+  test_correctness_test_O0
+
+LLVM Passes:
+------------
+  custom_opt_pass.so
+  loop_optimization_pass.so
+  simple_pass.so
+
+Build completed successfully!
+
+Next steps:
+1. Run benchmarks: ./scripts/run_benchmarks.sh
+2. Run validation: python3 tests/validation/validation_script.py
+3. Analyze results: python3 src/analysis_scripts/analyze_ir.py

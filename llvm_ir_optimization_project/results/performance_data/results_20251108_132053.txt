@@ -1,0 +1,7 @@
+LLVM Optimization Project - Benchmark Results
+Generated: Sat Nov  8 01:20:53 PM IST 2025
+
+EXECUTION TIMES:
+custom      : 0.245s ± 0.004s
+optimized   : 0.028s ± 0.003s
+baseline    : 0.263s ± 0.031s

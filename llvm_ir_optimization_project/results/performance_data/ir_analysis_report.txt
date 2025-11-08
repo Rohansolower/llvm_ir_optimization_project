@@ -1,0 +1,113 @@
+LLVM IR Analysis Report
+============================================================
+
+SUMMARY
+------------------------------
+
+BASELINE:
+  matrix_baseline_O2.ll:
+    total_instructions: 303
+    memory_operations: 58
+    arithmetic_operations: 31
+    control_flow: 82
+    basic_blocks: 0
+    functions: 4
+  matrix_baseline_O0.ll:
+    total_instructions: 189
+    memory_operations: 68
+    arithmetic_operations: 10
+    control_flow: 44
+    basic_blocks: 0
+    functions: 4
+  matrix_baseline.ll:
+    total_instructions: 149
+    memory_operations: 13
+    arithmetic_operations: 21
+    control_flow: 54
+    basic_blocks: 0
+    functions: 4
+  benchmark_matrix_O0.ll:
+    total_instructions: 262
+    memory_operations: 124
+    arithmetic_operations: 12
+    control_flow: 50
+    basic_blocks: 0
+    functions: 5
+
+OPTIMIZED:
+  matrix_optimized.ll:
+    total_instructions: 222
+    memory_operations: 17
+    arithmetic_operations: 38
+    control_flow: 76
+    basic_blocks: 0
+    functions: 5
+  benchmark_matrix_O2.ll:
+    total_instructions: 457
+    memory_operations: 116
+    arithmetic_operations: 43
+    control_flow: 109
+    basic_blocks: 0
+    functions: 5
+  matrix_optimized_O2.ll:
+    total_instructions: 477
+    memory_operations: 98
+    arithmetic_operations: 77
+    control_flow: 101
+    basic_blocks: 0
+    functions: 5
+
+CUSTOM:
+  matrix_with_loop_opt.ll:
+    total_instructions: 189
+    memory_operations: 68
+    arithmetic_operations: 10
+    control_flow: 44
+    basic_blocks: 0
+    functions: 4
+  matrix_optimized_custom.ll:
+    total_instructions: 189
+    memory_operations: 68
+    arithmetic_operations: 10
+    control_flow: 44
+    basic_blocks: 0
+    functions: 4
+  matrix_with_pass.ll:
+    total_instructions: 189
+    memory_operations: 68
+    arithmetic_operations: 10
+    control_flow: 44
+    basic_blocks: 0
+    functions: 4
+
+
+COMPARISONS
+------------------------------
+
+baseline_vs_optimized:
+  Instruction Type        File1    File2    Change    % Change
+  --------------------   ------   ------   ------    --------
+  br                       30       50       20      66.7%
+  call                     52       26      -26     -50.0%
+  and                       2        0       -2    -100.0%
+  zext                      1        2        1     100.0%
+  getelementptr            59       14      -45     -76.3%
+  add                      24       34       10      41.7%
+  ret                       4        5        1      25.0%
+  load                     50       11      -39     -78.0%
+  phi                      20       31       11      55.0%
+  mul                       6        3       -3     -50.0%
+  icmp                     20       26        6      30.0%
+  trunc                     1        4        3     300.0%
+  store                     8        6       -2     -25.0%
+  shl                       1        0       -1    -100.0%
+  or                       16        0      -16    -100.0%
+  functions                 4        5        1      25.0%
+  total_instructions      303      222      -81     -26.7%
+
+
+OPTIMIZATION RECOMMENDATIONS
+----------------------------------------
+1. Low arithmetic intensity (0.53 FLOPs/byte). Focus on memory optimizations.
+2. Multiplications reduced significantly. Strength reduction may have been applied.
+3. Good instruction count reduction achieved through optimizations.
